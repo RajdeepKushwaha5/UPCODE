@@ -50,7 +50,7 @@
     "express": "^5.3.0",
     "framer-motion": "^15.0.1",
     "helmet": "^8.3.0",
-    "isomorphic-dompurify": "^4.9.0",
+    "isomorphic-dompurify": "^4.10.0",
     "js-cookie": "^3.0.8",
     "lucide-react": "^1.88.0",
     "monaco-editor": "^0.58.0",
